@@ -84,7 +84,7 @@ python3 <project_file>.py
 
 These projects fulfill the requirements for the **freeCodeCamp Data Analysis with Python Certification**.
 
-🔗 [freecodecamp.org/learn/data-analysis-with-python](https://www.freecodecamp.org/learn/data-analysis-with-python/)
+🔗 https://freecodecamp.org/certification/aya1/data-analysis-with-python-v7
 
 ## Author
 
